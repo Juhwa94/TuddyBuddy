@@ -7,11 +7,6 @@
 ## 🎥 시연 영상
 > https://drive.google.com/file/d/17hqCNW51ySgNfkA7dnbhWFxA29OnCJ8q/view
 
-## 🚀 배포 주소
-https://13.124.197.107/
-> - 프로젝트의 전체 기능은 시연 영상과 로컬 실행 환경에서 정상적으로 확인할 수 있습니다.
-> - 배포 환경 이슈를 분석하며 CORS 설정, 환경변수, API 통신 구조를 개선하고 있습니다.
-
 ## 🎥 프리젠테이션
 > https://drive.google.com/file/d/1RVuZHOM6F-uMSv-uUPhnQPE8G4NsPt0I/view
 
